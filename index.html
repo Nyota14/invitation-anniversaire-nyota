@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta name="theme-color" content="#16091f">
+
+  <meta
+    name="description"
+    content="Invitation glamour à l’anniversaire de Nyota, le 14 juillet à 00 h 00."
+  >
+
+  <title>Invitation anniversaire de Nyota</title>
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Éléments décoratifs -->
+  <div class="page-background" aria-hidden="true"></div>
+  <div class="glitter-texture" aria-hidden="true"></div>
+
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <div id="sparkles" aria-hidden="true"></div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <!-- Bouton musique -->
+  <button
+    id="musicButton"
+    class="music-button"
+    type="button"
+    aria-label="Lire ou mettre en pause la musique"
+  >
+    <span class="music-note">♪</span>
+    <span id="musicText">Musique</span>
+  </button>
+
+  <!-- Lecteur YouTube invisible -->
+  <div class="youtube-player" aria-hidden="true">
+    <iframe
+      id="youtubePlayer"
+      src="https://www.youtube.com/embed/wjlUEY17kog?enablejsapi=1&controls=0&loop=1&playlist=wjlUEY17kog"
+      title="Musique de l’invitation"
+      allow="autoplay; encrypted-media"
+    ></iframe>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img
+      src="assets/hero.png"
+      alt="Portrait d’anniversaire de Nyota"
+      class="hero-image"
+    >
+
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-glitter" aria-hidden="true"></div>
+
+    <!-- Gros ballons -->
+    <div
+      class="balloon balloon-purple balloon-1"
+      aria-hidden="true"
+    ></div>
+
+    <div
+      class="balloon balloon-white balloon-2"
+      aria-hidden="true"
+    ></div>
+
+    <div
+      class="balloon balloon-pink balloon-3"
+      aria-hidden="true"
+    ></div>
+
+    <div
+      class="balloon balloon-black balloon-4"
+      aria-hidden="true"
+    ></div>
+
+    <div
+      class="balloon balloon-red balloon-5"
+      aria-hidden="true"
+    ></div>
+
+    <!-- Éclats décoratifs fixes -->
+    <span class="fixed-sparkle sparkle-a" aria-hidden="true">✦</span>
+    <span class="fixed-sparkle sparkle-b" aria-hidden="true">✧</span>
+    <span class="fixed-sparkle sparkle-c" aria-hidden="true">✦</span>
+    <span class="fixed-sparkle sparkle-d" aria-hidden="true">✧</span>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow">
+        Vous êtes cordialement invité(e)
+      </p>
+
+      <h1>
+        <span>À célébrer</span>
+        <strong>Nyota</strong>
+      </h1>
+
+      <div class="separator">
+        <span>✦</span>
+      </div>
+
+      <p class="hero-date">
+        14 juillet
+      </p>
+
+      <p class="hero-text">
+        Une célébration glamour, élégante et lumineuse,
+        imaginée pour ouvrir une nouvelle page,
+        créer de beaux souvenirs et partager la joie d’être ensemble.
+      </p>
+
+      <a href="#details" class="primary-button">
+        Découvrir l’invitation
+      </a>
+    </div>
+
+    <a
+      href="#details"
+      class="scroll-indicator"
+      aria-label="Descendre vers les informations"
+    >
+      <span>Découvrir</span>
+      <strong>↓</strong>
+    </a>
+  </header>
+
+  <main>
+    <!-- INFORMATIONS -->
+    <section id="details" class="section details-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">
+          Save the date
+        </p>
+
+        <h2>
+          Une soirée à retenir
+        </h2>
+
+        <p class="section-description">
+          Rendez-vous pour une célébration pleine de lumière,
+          d’élégance et de belles énergies.
+        </p>
+      </div>
+
+      <div class="details-grid">
+        <article class="detail-card reveal">
+          <span class="number">01</span>
+
+          <div class="detail-icon" aria-hidden="true">
+            ◇
+          </div>
+
+          <h3>Date</h3>
+
+          <p>14 juillet</p>
+        </article>
+
+        <article class="detail-card reveal">
+          <span class="number">02</span>
+
+          <div class="detail-icon" aria-hidden="true">
+            ◷
+          </div>
+
+          <h3>Heure</h3>
+
+          <p>00 h 00</p>
+        </article>
+
+        <article class="detail-card reveal">
+          <span class="number">03</span>
+
+          <div class="detail-icon" aria-hidden="true">
+           ⌂
+          </div>
+
+          <h3>Lieu</h3>
+
+          <p>Maison · En ligne</p>
+        </article>
+
+        <article class="detail-card reveal">
+          <span class="number">04</span>
+
+          <div class="detail-icon" aria-hidden="true">
+            ✦
+          </div>
+
+          <h3>Dress code</h3>
+
+          <p>
+            Glamour chic : violet, rose, blanc,
+            noir ou rouge
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="message-section">
+      <div class="message-overlay" aria-hidden="true"></div>
+      <div class="message-glitter" aria-hidden="true"></div>
+
+      <div class="message-content reveal">
+        <p class="eyebrow">
+          Une nuit, une lumière, un souvenir
+        </p>
+
+        <blockquote>
+          Venez avec votre plus beau sourire.
+          Le reste sera confié aux lumières,
+          aux ballons et à la magie de cette célébration.
+        </blockquote>
+
+        <div class="quote-decoration" aria-hidden="true">
+          <span></span>
+          <strong>✦</strong>
+          <span></span>
+        </div>
+
+        <p class="quote-signature">
+          Nyota
+        </p>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="section gallery-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">
+          L’univers de la célébration
+        </p>
+
+        <h2>
+          Glamour mood
+        </h2>
+
+        <p class="section-description">
+          Une galerie entre élégance, douceur,
+          lumière et personnalité.
+        </p>
+      </div>
+
+      <div class="gallery">
+        <figure class="photo-card large reveal">
+          <img
+            src="assets/portrait-2.png"
+            alt="Portrait élégant de Nyota"
+            loading="lazy"
+          >
+
+          <figcaption>
+            <span>Élégance</span>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card reveal">
+          <img
+            src="assets/portrait-3.png"
+            alt="Portrait souriant de Nyota"
+            loading="lazy"
+          >
+
+          <figcaption>
+            <span>Lumière</span>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card reveal">
+          <img
+            src="assets/art-1.jpeg"
+            alt="Illustration glamour de Nyota"
+            loading="lazy"
+          >
+
+          <figcaption>
+            <span>Audace</span>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card reveal">
+          <img
+            src="assets/art-2.jpeg"
+            alt="Illustration chic de Nyota"
+            loading="lazy"
+          >
+
+          <figcaption>
+            <span>Énergie</span>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card reveal">
+          <img
+            src="assets/art-3.jpeg"
+            alt="Illustration florale de Nyota"
+            loading="lazy"
+          >
+
+          <figcaption>
+            <span>Nature</span>
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card wide reveal">
+          <img
+            src="assets/rain.png"
+            alt="Portrait artistique noir et blanc de Nyota"
+            loading="lazy"
+          >
+
+          <figcaption>
+            <span>Présence</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONFIRMATION -->
+    <section class="section rsvp-section">
+      <div class="rsvp-card reveal">
+        <div class="rsvp-sparkles" aria-hidden="true">
+          <span>✦</span>
+          <span>✧</span>
+          <span>✦</span>
+        </div>
+
+        <p class="eyebrow">
+          Votre présence compte
+        </p>
+
+        <h2>
+          Confirmez votre présence
+        </h2>
+
+        <p>
+          Merci de confirmer votre présence par e-mail.
+          Votre message peut simplement indiquer votre nom
+          ainsi que votre disponibilité pour la célébration.
+        </p>
+
+        <a
+          class="primary-button mail-button"
+          href="mailto:globalnyota97@gmail.com?subject=Confirmation%20anniversaire%20de%20Nyota&body=Bonjour%20Nyota%2C%0A%0AJe%20confirme%20ma%20présence%20pour%20la%20célébration%20du%2014%20juillet%20à%2000%20h%2000.%0A%0ANom%20%3A%20"
+        >
+          Confirmer par e-mail
+        </a>
+
+        <a
+          class="email-address"
+          href="mailto:mailto:globalnyota97@gmail.com"
+        >
+          NYOTA STAR
+        </a>
+
+        <div class="signature">
+          Nyota
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-star" aria-hidden="true">✦</span>
+
+        <div>
+          <p>Invitation personnelle</p>
+          <strong>Nyota · 14 juillet · 00 h 00</strong>
+        </div>
+      </div>
+
+      <div class="creator-credit">
+        <span>Création du site</span>
+
+        <a
+          href="https://globalnyota-its.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GlobalNyota ITS
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <a href="mailto:globalnyota97@gmail.com">
+        NYOTA STAR
+      </a>
+
+      <span>
+        © <span id="currentYear"></span> Nyota
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
